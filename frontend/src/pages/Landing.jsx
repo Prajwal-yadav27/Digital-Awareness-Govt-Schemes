@@ -79,7 +79,7 @@ const Landing = () => {
           <div>
             <span className="pro-eyebrow">Central &amp; State government services</span>
             <h1 id="landing-hero-title" className="pro-hero-title">
-              Digital Awareness Platform for Indian Government Schemes
+              Government Schemes Awarness Platform Using MERN Stack
             </h1>
             <p className="pro-hero-sub">
               Citizens can discover government welfare schemes and find relevant public events —
